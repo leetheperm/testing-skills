@@ -1,0 +1,3 @@
+interface:
+  display_name: "Quality Characteristics Test Ideas"
+  short_description: "Generate test ideas from quality characteristics"

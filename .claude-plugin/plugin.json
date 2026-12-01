@@ -1,0 +1,13 @@
+{
+  "name": "testing-skills",
+  "version": "0.1.0",
+  "description": "Agent skills for context-driven software testing.",
+  "author": {
+    "name": "Lee Davies"
+  },
+  "keywords": ["testing", "quality", "exploratory-testing", "skills"],
+  "skills": [
+    "./skills/testing/quality-grilling",
+    "./skills/testing/quality-characteristics-test-ideas"
+  ]
+}
